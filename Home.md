@@ -1,12 +1,10 @@
-## Introduction
-This wiki will document the long term goal of the project that started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. 
+# Introduction
+This wiki will document the long term goal of the project that started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
-New chapters are are being prototyped for the updated online book. The intent is to bring the whole project up to the standard of actual published book.   
+1. **_Symbolic-Modified-Nodal-Analysis-using-Python_**: a GitHub pages HTML book
+1. **_SymMNA_**: a repository for the Python module that holds the MNA function
 
-Moving these notes to the GitHub Wiki
-
-- bring the three repositories under a plan
-
+Repository 1) is the documentation for the project and 2) is just the Python module.
 
 ## ToDo List
 
@@ -17,7 +15,7 @@ Moving these notes to the GitHub Wiki
 - [ ] remove old unused files from the build folder
 - [ ] Update and add boost converter chapter
 - [x] update quarto.yml and organize new chapters, remove old chapters
-- [ ] write some code to find the book dependencies and test links
+- [ ] write some code to find the book dependencies and links
 - [x] Rewrite index.qmd - the "About" or "Welcome" page
 - [x] merge the two Preface versions
 - [x] merge and update the two introduction versions 
@@ -26,21 +24,22 @@ Moving these notes to the GitHub Wiki
 - [x] research GitHub Actions – this is a paid service
 - [x] added git to \docs folder
 - [x] Linking git to GitHub
-- [ ] Think about adding a glossary
 - [ ] update the list of variables
 - [x] test the search feature, which serves as an index.
 - [ ] finish the design of the cover
 - [x] remove chapter 22 – phasor analysis is repeated
 - [x] update change log
-- [ ] Make a table of schematic element types: RLC, independent and controlled sources, Op Amp, etc.
+- [x] Make a table of schematic element types: RLC, independent and controlled sources, Op Amp, etc.
 - [x] Table of Laplace transforms
 - [x] Need a plan for keeping and using the odt source files – see folder: odt_source_files
 - [ ] find old master ToDo list or make new one
-- [x] put this file in the appendix
+- [x] put this file in the Wiki
 - [ ] add chapter summary to chapters, draft a template below
 - [x] update Github pages
+- [ ] update SymMNA example notebook
 
-
+# HTML Book
+GitHub pages HTML book.
 ## Chapter Status
 
 | Chapter | Draft Status |
@@ -49,22 +48,33 @@ Moving these notes to the GitHub Wiki
 | Preface.qmd | done | 
 | Introduction.qmd | done | 
 | Basic_concepts.qmd | done | 
- | Modified_Nodal_Analysis.qmd | done | 
- | MNA_with_python.ipynb | done for now, but need to update narrative and summary | 
- | resistive_networks.ipynb | done for now, but need to update narrative and summary | 
- | RLC_networks.ipynb | done for now, but need to update narrative and summary | 
- | Transfer_function.ipynb | done for now, but need to update narrative and summary | 
- | Transient_analysis.ipynb | done for now, but need to update narrative and summary | 
- | Mutual_inductance.ipynb | update narrative and summary | 
- | Initial_conditions.ipynb | update narrative and summary | 
- | Example problems | review all | 
+| Modified_Nodal_Analysis.qmd | done | 
+| MNA_with_python.ipynb | done for now, but need to update narrative and summary | 
+| resistive_networks.ipynb | done for now, but need to update narrative and summary | 
+| RLC_networks.ipynb | done for now, but need to update narrative and summary | 
+| Transfer_function.ipynb | done for now, but need to update narrative and summary | 
+| Transient_analysis.ipynb | done for now, but need to update narrative and summary | 
+| Mutual_inductance.ipynb | update narrative and summary | 
+| Initial_conditions.ipynb | update narrative and summary | 
+| Example problems | review all | 
 : {tbl-colwidths="[20,80]"}
 
 "done" means ready to commit a new version of the book.
 
+## Work Flow
+The source material is located:
+- JupyterLab notebooks
+- odt files
+- qmd files
+
+Editing of the source material will touch many files as the project matures. Now that the HTML book can be updated with a git commit and push, updates can be incremental. Small incremental updates will have a commit comment that describes the change. Substantial updates will get an entry in the Revision history table and the publish date on the home readme.md page and _quarto.yml will be updated to the push date.  
+
+### Commit Comments
+- Incremental updates commit comment: incremental-fix spelling, grammar and narrative.
+- Commits coinciding with Change_log.qmd updates: major-see Appendix Change log chapter.    
+
 ## Chapter Summary
 Make the chapter summaries consistent.
-
 - recap
 - why this chapter is important
 -  Bulleted list of the most important points
@@ -123,7 +133,7 @@ This is the final safety net before the book goes to print or digital distributi
 - Their Focus: Catching "orphans" or "widows" (stray lines of text), checking page numbers, ensuring images are aligned with their captions, and spotting any lingering typos missed in previous rounds.
 - Why it matters: It’s the last chance to ensure the book looks polished and professional.
 
-### Summary of the Workflow
+### Editing Workflow
 
 | Editor Type | Phase | Primary Goal |
 |:---|:---|:---|
@@ -516,4 +526,4 @@ Notice that we have used  for Thévenin labels and  for units in Roman font, as 
 -->
 
 
-
+# Python MNA Module
