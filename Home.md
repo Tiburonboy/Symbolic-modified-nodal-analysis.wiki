@@ -1,10 +1,10 @@
 # Introduction
 This wiki will document the long term goal of the project that started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
-1. **_Symbolic-Modified-Nodal-Analysis-using-Python_**: a GitHub pages HTML book
-1. **_SymMNA_**: a repository for the Python module that holds the MNA function
+1. _Symbolic-Modified-Nodal-Analysis-using-Python_: a GitHub pages HTML book which documents the Python MNA code.
+1. _SymMNA_: a repository for the Python module that holds the MNA function.
 
-Repository 1) is the documentation for the project and 2) is just the Python module.
+Repository 1) is the documentation for the project and 2) is just the Python module. Eventually, this repository will be updated
 
 ## ToDo List
 
