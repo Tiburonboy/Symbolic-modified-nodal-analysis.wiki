@@ -1,7 +1,5 @@
-Welcome to the Symbolic-modified-nodal-analysis wiki!
-
-
-# Project Notes
+## Introduction
+This wiki will document the long term goal of the project that started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. 
 
 New chapters are are being prototyped for the updated online book. The intent is to bring the whole project up to the standard of actual published book.   
 
