@@ -37,7 +37,7 @@ Repository 1) is the documentation in book form and 2) is the Python module. At 
 - [x] put this file in the Wiki
 - [ ] add chapter summary to chapters, draft a template below
 - [x] update Github pages
-- [ ] update SymMNA example notebook
+- [x] update SymMNA example notebook
 
 # HTML Book
 GitHub pages HTML book.
