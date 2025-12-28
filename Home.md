@@ -1,10 +1,11 @@
 # Introduction
-This wiki will document the long term goal of the project that started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
+Last update; 31 Dec 2025   
+This wiki will document the long term goals of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
 1. _Symbolic-Modified-Nodal-Analysis-using-Python_: a GitHub pages HTML book which documents the Python MNA code.
 1. _SymMNA_: a repository for the Python module that holds the MNA function.
 
-Repository 1) is the documentation for the project and 2) is just the Python module. Eventually, this repository will be updated
+Repository 1) is the documentation in book form and 2) is the Python module. At some point, repository 1) will be up dated and the old code will be purged. 
 
 ## ToDo List
 
@@ -32,7 +33,7 @@ Repository 1) is the documentation for the project and 2) is just the Python mod
 - [x] Make a table of schematic element types: RLC, independent and controlled sources, Op Amp, etc.
 - [x] Table of Laplace transforms
 - [x] Need a plan for keeping and using the odt source files – see folder: odt_source_files
-- [ ] find old master ToDo list or make new one
+- [x] find old master ToDo list or make new one found here - /home/jeff32/Documents/Quarto_projects/Symbolic-Modified-Nodal-Analysis-using-Python/draft_docs/To Do List.odt
 - [x] put this file in the Wiki
 - [ ] add chapter summary to chapters, draft a template below
 - [x] update Github pages
@@ -57,17 +58,80 @@ GitHub pages HTML book.
 | Mutual_inductance.ipynb | update narrative and summary | 
 | Initial_conditions.ipynb | update narrative and summary | 
 | Example problems | review all | 
+
 : {tbl-colwidths="[20,80]"}
 
 "done" means ready to commit a new version of the book.
 
+| Chapter/file name | Status | Notes |
+|:---|:---:|:---|
+| index.qmd |  |  |
+| Preface.qmd |  |  |
+| Introduction.qmd |  |  |
+| Basic_concepts.qmd |  |  |
+| Modified_Nodal_Analysis.qmd |  |  |
+| MNA_with_python.ipynb |  |  |
+| Resistive_networks.ipynb |  |  |
+| RLC_networks.ipynb |  |  |
+| Transfer_function.ipynb |  |  |
+| Transient_analysis.ipynb |  |  |
+| Mutual_inductance.ipynb |  |  |
+| Initial_conditions.ipynb |  |  |
+| Example-problems.qmd |  |  |
+| Two port parameters.ipynb |  |  |
+| Thevenin equivalent circuit.ipynb |  |  |
+| State-variable-filter.ipynb |  |  |
+| Superposition.ipynb |  |  |
+| 2nd_order_BRF.ipynb |  |  |
+| Elliptic-function-LPF.ipynb |  |  |
+| Bridge-T.ipynb |  |  |
+| Pi-Filter.ipynb |  |  |
+| SIDO-low-pass-filter.ipynb |  |  |
+| Super-node.ipynb |  |  |
+| Modeling Op Amps.ipynb |  |  |
+| Op Amp circuits.ipynb |  |  |
+| Two amplifier RIAA Phono Preamp.ipynb |  |  |
+| mech-sys.ipynb |  |  |
+| Klon Centaur part 1.ipynb |  |  |
+| Klon Centaur part 2v0.ipynb |  |  |
+| Klon Centaur part 3v1.ipynb |  |  |
+| Wien bridge oscillator.ipynb |  |  |
+| Diode Circuit.ipynb |  |  |
+| Bridged-T-coil_v2.ipynb |  |  |
+| Validation-tests.qmd |  |  |
+| test_1.ipynb |  |  |
+| test_2.ipynb |  |  |
+| test_3.ipynb |  |  |
+| test_4.ipynb |  |  |
+| test_5.ipynb |  |  |
+| test_6.ipynb |  |  |
+| test_7.ipynb |  |  |
+| test_8.ipynb |  |  |
+| test_9.ipynb |  |  |
+| test_10.ipynb |  |  |
+| test_11.ipynb |  |  |
+| test_12.ipynb |  |  |
+| test_13.ipynb |  |  |
+| test_14.ipynb |  |  |
+| test_15.ipynb |  |  |
+| References.qmd |  |  |
+| SymMNA_py.qmd |  |  |
+| Change-log.qmd |  |  |
+| Google Colab.qmd |  |  |
+| SMNA_mobile.ipynb |  |  |
+| EasyEDA_schematic_editor.qmd |  |  |
+| History_of_Electric_Circuit_Analysis.qmd |  |  |
+| Quick_ref.qmd |  |  |
+
 ## Work Flow
-The source material is located:
+The source material is located in:
 - JupyterLab notebooks
 - odt files
 - qmd files
 
-Editing of the source material will touch many files as the project matures. Now that the HTML book can be updated with a git commit and push, updates can be incremental. Small incremental updates will have a commit comment that describes the change. Substantial updates will get an entry in the Revision history table and the publish date on the home readme.md page and _quarto.yml will be updated to the push date.  
+Editing of the source material will touch many of the files as the project matures. Now that the HTML book can be updated with a git commit and push, updates can be incremental. Small incremental updates will have a commit comment that describes the change. Substantial updates will get an entry in the Revision history table and the publish date on the home readme.md page and _quarto.yml will be updated to the push date.  
+
+I probably should render the book at least once a month. This will keep ToC, chapter index and references up to date. 
 
 ### Commit Comments
 - Incremental updates commit comment: incremental-fix spelling, grammar and narrative.
@@ -80,9 +144,9 @@ Make the chapter summaries consistent.
 -  Bulleted list of the most important points
 
 ## Front Matter
-The file _index.qmd_ serves as the Front Matter normally found in a physical book. Quarto generates the table of contents.
+The file _index.qmd_ serves as the Front Matter normally found in a physical book. Quarto generates the table of contents displayed in the left side margin.
 
-Missing is a Table of Figures and Table of Tables.
+There is no Table of Figures or Table of Tables generated by Quarto.
 
 ## Updates to change log
 
@@ -524,6 +588,5 @@ Notice that we have used  for Thévenin labels and  for units in Roman font, as 
 
 
 -->
-
 
 # Python MNA Module
