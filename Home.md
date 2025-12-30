@@ -1,5 +1,5 @@
 # Introduction
-Last update; 31 Dec 2025   
+Last update; 30 Dec 2025   
 This wiki will document the long term goals of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
 1. _Symbolic-Modified-Nodal-Analysis-using-Python_: a GitHub pages HTML book which documents the Python MNA code.
@@ -38,30 +38,13 @@ Repository 1) is the documentation in book form and 2) is the Python module. At 
 - [ ] add chapter summary to chapters, draft a template below
 - [x] update Github pages
 - [x] update SymMNA example notebook
-
+- [x] update SymMNA readme.md, follow examples for good readme's
+- [ ] write a Python script to extract all the schematic file names and find the .asc files and archive to GitHub. Some schematic names might not be exact matches. Reconcile these as part of the effort. Maybe generated a contact sheet. 
+- [ ] Write a Python script to make a list of the book's dependencies, (see shutil)
 # HTML Book
 GitHub pages HTML book.
 ## Chapter Status
-
-| Chapter | Draft Status |
-|:---|:---|
-| index.qmd | done | 
-| Preface.qmd | done | 
-| Introduction.qmd | done | 
-| Basic_concepts.qmd | done | 
-| Modified_Nodal_Analysis.qmd | done | 
-| MNA_with_python.ipynb | done for now, but need to update narrative and summary | 
-| resistive_networks.ipynb | done for now, but need to update narrative and summary | 
-| RLC_networks.ipynb | done for now, but need to update narrative and summary | 
-| Transfer_function.ipynb | done for now, but need to update narrative and summary | 
-| Transient_analysis.ipynb | done for now, but need to update narrative and summary | 
-| Mutual_inductance.ipynb | update narrative and summary | 
-| Initial_conditions.ipynb | update narrative and summary | 
-| Example problems | review all | 
-
-: {tbl-colwidths="[20,80]"}
-
-"done" means ready to commit a new version of the book.
+A table to keep track of edits and updates.
 
 | Chapter/file name | Status | Notes |
 |:---|:---:|:---|
@@ -131,11 +114,11 @@ The source material is located in:
 
 Editing of the source material will touch many of the files as the project matures. Now that the HTML book can be updated with a git commit and push, updates can be incremental. Small incremental updates will have a commit comment that describes the change. Substantial updates will get an entry in the Revision history table and the publish date on the home readme.md page and _quarto.yml will be updated to the push date.  
 
-I probably should render the book at least once a month. This will keep ToC, chapter index and references up to date. 
+I probably should render the book at least once a month during the development of the book. This could coincide with additions to the change log table in the appendix. This will keep ToC, chapter index and references up to date. 
 
 ### Commit Comments
-- Incremental updates commit comment: incremental-fix spelling, grammar and narrative.
-- Commits coinciding with Change_log.qmd updates: major-see Appendix Change log chapter.    
+- Incremental commit: (filename[s])-fix spelling, grammar, code and/or narrative.
+- Commits coinciding with Change_log.qmd updates: major-see Change log in Appendix.    
 
 ## Chapter Summary
 Make the chapter summaries consistent.
