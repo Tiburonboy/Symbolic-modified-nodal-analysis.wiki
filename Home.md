@@ -1,5 +1,5 @@
 # Introduction
-Last update; 31 Dec 2025   
+Last update: 3 Jan 2026   
 This wiki will document the long term goals of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
 1. _Symbolic-Modified-Nodal-Analysis-using-Python_: a GitHub pages HTML book which documents the Python MNA code.
@@ -55,7 +55,7 @@ A table to keep track of chapter edits and updates.
 | Basic_concepts.qmd |  |  |
 | Modified_Nodal_Analysis.qmd |  |  |
 | MNA_with_python.ipynb |  |  |
-| Resistive_networks.ipynb |  |  |
+| Resistive_networks.ipynb |  | need to clean up notes and comments, remove large blocks of commented text |
 | RLC_networks.ipynb |  |  |
 | Transfer_function.ipynb |  |  |
 | Transient_analysis.ipynb |  |  |
@@ -90,7 +90,7 @@ A table to keep track of chapter edits and updates.
 | test_5.ipynb |  |  |
 | test_6.ipynb |  |  |
 | test_7.ipynb |  |  |
-| test_8.ipynb |  |  |
+| test_8.ipynb | x | See note, some clean up required |
 | test_9.ipynb |  |  |
 | test_10.ipynb |  |  |
 | test_11.ipynb |  |  |
@@ -205,4 +205,4 @@ This is the final safety net before the book goes to print or digital distributi
 
 
 # Python MNA Module
-Comments …
+The Readme.md file for this repo has been updated.
