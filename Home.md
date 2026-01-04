@@ -1,5 +1,5 @@
 # Introduction
-Last update: 3 Jan 2026   
+Last update: 4 Jan 2026   
 This wiki will document the long term goals of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
 1. _Symbolic-Modified-Nodal-Analysis-using-Python_: a GitHub pages HTML book which documents the Python MNA code.
@@ -16,7 +16,6 @@ Repository 1) is the documentation in book form and 2) is the Python module. At 
 - [ ] remove old unused files from the build folder
 - [ ] Update and add boost converter chapter
 - [x] update quarto.yml and organize new chapters, remove old chapters
-- [ ] write some code to find the book dependencies and links
 - [x] Rewrite index.qmd - the "About" or "Welcome" page
 - [x] merge the two Preface versions
 - [x] merge and update the two introduction versions 
@@ -49,69 +48,67 @@ A table to keep track of chapter edits and updates.
 
 | Chapter/file name | Status | Notes |
 |:---|:---:|:---|
-| index.qmd |  |  |
-| Preface.qmd |  |  |
-| Introduction.qmd |  |  |
-| Basic_concepts.qmd |  |  |
-| Modified_Nodal_Analysis.qmd |  |  |
-| MNA_with_python.ipynb |  |  |
-| Resistive_networks.ipynb |  | need to clean up notes and comments, remove large blocks of commented text |
-| RLC_networks.ipynb |  |  |
-| Transfer_function.ipynb |  |  |
-| Transient_analysis.ipynb |  |  |
-| Mutual_inductance.ipynb |  |  |
-| Initial_conditions.ipynb |  |  |
-| Example-problems.qmd |  |  |
-| Two port parameters.ipynb |  |  |
-| Thevenin equivalent circuit.ipynb |  |  |
-| State-variable-filter.ipynb |  |  |
-| Superposition.ipynb |  |  |
-| 2nd_order_BRF.ipynb |  |  |
-| Elliptic-function-LPF.ipynb |  |  |
-| Bridge-T.ipynb |  |  |
-| Pi-Filter.ipynb |  |  |
-| SIDO-low-pass-filter.ipynb |  |  |
-| Super-node.ipynb |  |  |
-| Modeling Op Amps.ipynb |  |  |
-| Op Amp circuits.ipynb |  |  |
-| Two amplifier RIAA Phono Preamp.ipynb |  |  |
-| mech-sys.ipynb |  |  |
-| Klon Centaur part 1.ipynb |  |  |
-| Klon Centaur part 2v0.ipynb |  |  |
-| Klon Centaur part 3v1.ipynb |  |  |
-| Wien bridge oscillator.ipynb |  |  |
-| Diode Circuit.ipynb |  |  |
-| Bridged-T-coil_v2.ipynb |  |  |
-| Validation-tests.qmd |  |  |
-| test_1.ipynb |  |  |
-| test_2.ipynb |  |  |
-| test_3.ipynb |  |  |
-| test_4.ipynb |  |  |
-| test_5.ipynb |  |  |
-| test_6.ipynb |  |  |
-| test_7.ipynb |  |  |
-| test_8.ipynb | x | See note, some clean up required |
-| test_9.ipynb |  |  |
-| test_10.ipynb |  |  |
-| test_11.ipynb |  |  |
-| test_12.ipynb |  |  |
-| test_13.ipynb |  |  |
-| test_14.ipynb |  |  |
-| test_15.ipynb |  |  |
-| References.qmd |  |  |
-| SymMNA_py.qmd |  |  |
-| Change-log.qmd |  |  |
-| Google Colab.qmd |  |  |
-| SMNA_mobile.ipynb |  |  |
-| EasyEDA_schematic_editor.qmd |  |  |
-| History_of_Electric_Circuit_Analysis.qmd |  |  |
-| Quick_ref.qmd |  |  |
+| index.qmd | 1  |  |
+| Preface.qmd | 1 |  |
+| Introduction.qmd | 1 |  |
+| Basic_concepts.qmd | 0 |  |
+| Modified_Nodal_Analysis.qmd | 1 |  |
+| MNA_with_python.ipynb | 2 |  |
+| Resistive_networks.ipynb | 0 | need to clean up notes and comments, remove large blocks of commented text |
+| RLC_networks.ipynb | 0 |  |
+| Transfer_function.ipynb | 0 |  |
+| Transient_analysis.ipynb | 0 |  |
+| Mutual_inductance.ipynb | 0 |  |
+| Initial_conditions.ipynb | 0 | Still investigating the use of a step function for the inductor's initial conditions since the results don't look correct. |
+| Example-problems.qmd | 1 |  |
+| Two port parameters.ipynb | 1 |  |
+| Thevenin equivalent circuit.ipynb | 1 |  |
+| State-variable-filter.ipynb | 1 |  |
+| Superposition.ipynb | 1 |  |
+| 2nd_order_BRF.ipynb | 1 |  |
+| Elliptic-function-LPF.ipynb | 1 |  |
+| Bridge-T.ipynb | 1 |  |
+| Pi-Filter.ipynb | 1 |  |
+| SIDO-low-pass-filter.ipynb | 1 |  |
+| Super-node.ipynb | 1 |  |
+| Modeling Op Amps.ipynb | 1 |  |
+| Op Amp circuits.ipynb | 1 |  |
+| Two amplifier RIAA Phono Preamp.ipynb | 2 |  |
+| mech-sys.ipynb | 2 |  |
+| Klon Centaur part 1.ipynb | 2 |  |
+| Klon Centaur part 2v0.ipynb | 2 |  |
+| Klon Centaur part 3v1.ipynb | 2 |  |
+| Wien bridge oscillator.ipynb | 2 |  |
+| Diode Circuit.ipynb | 2 |  |
+| Bridged-T-coil_v2.ipynb | 2 |  |
+| Validation-tests.qmd | 2 |  |
+| test_1.ipynb | 1 |  |
+| test_2.ipynb | 1 |  |
+| test_3.ipynb | 1 |  |
+| test_4.ipynb | 1 |  |
+| test_5.ipynb | 1 |  |
+| test_6.ipynb | 1 |  |
+| test_7.ipynb | 1 |  |
+| test_8.ipynb | 0 | See note, some clean up required |
+| test_9.ipynb | 1 |  |
+| test_10.ipynb | 1 |  |
+| test_11.ipynb | 1 |  |
+| test_12.ipynb | 1 |  |
+| test_13.ipynb | 1 |  |
+| test_14.ipynb | 1 |  |
+| test_15.ipynb | 1 |  |
+| References.qmd | x |  |
+| SymMNA_py.qmd | 2 |  |
+| Change-log.qmd | 1 |  |
+| Google Colab.qmd | 2 |  |
+| SMNA_mobile.ipynb | 2 |  |
+| EasyEDA_schematic_editor.qmd | 2 |  |
+| History_of_Electric_Circuit_Analysis.qmd | 0 |  |
+| Quick_ref.qmd | 0 |  |
 
-**Initial_conditions Notes** 
-
-> [!NOTE]
-> Still investigating the use of a step function for the inductor's initial conditions since the results don't look correct.  
-
+Status:  a number starting at 0 and increasing to indicate state of maturity. A status of zero would indicate an initial draft, whereas a numbers higher than 1 would indicate one or multiple edit and proofreading passes have taken place.
+ 
+Initial_conditions Notes   
 
 - @Hayt1978 see pages 720 and 721
 - @Johnson1978 see pages 
@@ -203,6 +200,9 @@ This is the final safety net before the book goes to print or digital distributi
 | Proofreading | Final | Formatting and "last-look" errors |
 
 
+# Physical Book
+One day, take some of the material contained in the HTML book and create a physical book to publish on Kindle. The HTML book would be rewritten to be an online resource for the physical book. 
 
 # Python MNA Module
-The Readme.md file for this repo has been updated.
+The Readme.md file for this Python module has been updated.
+
