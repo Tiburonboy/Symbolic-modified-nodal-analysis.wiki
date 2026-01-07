@@ -1,5 +1,5 @@
 # Introduction
-Last update: 4 Jan 2026   
+Last update: 7 Jan 2026   
 This wiki will document the long term goals of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
 1. _Symbolic-Modified-Nodal-Analysis-using-Python_: a GitHub pages HTML book which documents the Python MNA code.
@@ -9,37 +9,17 @@ Repository 1) is the documentation in book form and 2) is the Python module. At 
 
 ## ToDo List
 
-- [x] In Github /backup, delete folder and create new backup folder. Add note.
-- [x] Archive current version to Github /backup.
-- [x] merge the two transient analysis chapters
-- [x] label archived version as old organized book. Revision history needs to annotate this update
-- [ ] remove old unused files from the build folder
+- [ ] remove old unused files from build folder
 - [ ] Update and add boost converter chapter
-- [x] update quarto.yml and organize new chapters, remove old chapters
-- [x] Rewrite index.qmd - the "About" or "Welcome" page
-- [x] merge the two Preface versions
-- [x] merge and update the two introduction versions 
-- [x] merge chapter 32 and chapter 2, MNA History and Theory
-- [x] move chapter 4 to the end of chapter 3
-- [x] research GitHub Actions – this is a paid service
-- [x] added git to \docs folder
-- [x] Linking git to GitHub
+- [ ] update quarto.yml and organize new chapters, remove old chapters, remove commented chapters
 - [ ] update the list of variables
-- [x] test the search feature, which serves as an index.
 - [ ] finish the design of the cover
-- [x] remove chapter 22 – phasor analysis is repeated
-- [x] update change log
-- [x] Make a table of schematic element types: RLC, independent and controlled sources, Op Amp, etc.
-- [x] Table of Laplace transforms
-- [x] Need a plan for keeping and using the odt source files – see folder: odt_source_files
+- [ ] update change log
 - [x] find old master ToDo list or make new one found here - /home/jeff32/Documents/Quarto_projects/Symbolic-Modified-Nodal-Analysis-using-Python/draft_docs/To Do List.odt
-- [x] put this file in the Wiki
 - [ ] add chapter summary to chapters, draft a template below
-- [x] update Github pages
-- [x] update SymMNA example notebook
-- [x] update SymMNA readme.md, follow examples for good readme's
-- [ ] write a Python script to extract all the schematic file names and find the .asc files and archive to GitHub. Some schematic names might not be exact matches. Reconcile these as part of the effort. Maybe generated a contact sheet. 
-- [ ] Write a Python script to make a list of the book's dependencies, (see shutil)
+- [ ] write a Python script to extract all the schematic file names and find the .asc files.
+- [ ] Some schematic names might not be exact matches. Reconcile these as part of the effort. Maybe generated a contact sheet. 
+- [ ] Write a Python script to make a list of the book's dependencies, (see shutil) and do backups
 - [ ] Update links to GitHub source code.
 # HTML Book
 GitHub pages HTML book.
@@ -54,7 +34,7 @@ A table to keep track of chapter edits and updates.
 | Basic_concepts.qmd | 0 |  |
 | Modified_Nodal_Analysis.qmd | 1 |  |
 | MNA_with_python.ipynb | 2 |  |
-| Resistive_networks.ipynb | 0 | need to clean up notes and comments, remove large blocks of commented text |
+| Resistive_networks.ipynb | 0 | Need to clean up notes and comments, remove large blocks of commented text |
 | RLC_networks.ipynb | 0 |  |
 | Transfer_function.ipynb | 0 |  |
 | Transient_analysis.ipynb | 0 |  |
@@ -89,7 +69,7 @@ A table to keep track of chapter edits and updates.
 | test_5.ipynb | 1 |  |
 | test_6.ipynb | 1 |  |
 | test_7.ipynb | 1 |  |
-| test_8.ipynb | 0 | See note, some clean up required |
+| test_8.ipynb | 0 | See note, some clean up required, need to fix schematic bottom is cut off. |
 | test_9.ipynb | 1 |  |
 | test_10.ipynb | 1 |  |
 | test_11.ipynb | 1 |  |
@@ -106,7 +86,7 @@ A table to keep track of chapter edits and updates.
 | History_of_Electric_Circuit_Analysis.qmd | 0 |  |
 | Quick_ref.qmd | 0 |  |
 
-Status:  a number starting at 0 and increasing to indicate state of maturity. A status of zero would indicate an initial draft, whereas a numbers higher than 1 would indicate one or multiple edit and proofreading passes have taken place.
+**Status**:  a number starting at 0 and increasing to indicate state of maturity. A status of zero would indicate an initial draft, whereas a numbers higher than 1 would indicate one or multiple edit and proofreading passes have taken place.
  
 Initial_conditions Notes   
 
@@ -123,7 +103,7 @@ The source material is located in:
 - odt files
 - qmd files
 
-Editing of the source material will touch many of the files as the project matures. Now that the HTML book can be updated with a git commit and push, updates can be incremental. Small incremental updates will have a commit comment that describes the change. Substantial updates will get an entry in the Revision history table and the publish date on the home readme.md page and _quarto.yml will be updated to the push date.  
+Editing of the source material will touch many of the files as the project matures. Now that the HTML book can be updated with a git commit and push, updates can be incremental. Small incremental updates will have a generic commit comment. Major updates will get an entry in the Revision History Table and the publish date on the home readme.md page and _quarto.yml will reflect the date of the major update.  
 
 I probably should render the book at least once a month during the development of the book. This could coincide with additions to the change log table in the appendix. This will keep ToC, chapter index and references up to date. 
 
@@ -145,9 +125,6 @@ There is no Table of Figures or Table of Tables generated by Quarto.
 ## Updates to change log
 
 See Table B.2 Book Change History in appendix for detailed description of changes.
-
-  
-
 
 ## Editing
 
@@ -204,5 +181,5 @@ This is the final safety net before the book goes to print or digital distributi
 One day, take some of the material contained in the HTML book and create a physical book to publish on Kindle. The HTML book would be rewritten to be an online resource for the physical book. 
 
 # Python MNA Module
-The Readme.md file for this Python module has been updated.
+The Readme.md file for the Python module has been updated.
 
