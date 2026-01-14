@@ -1,5 +1,5 @@
 # Introduction
-Last update: 7 Jan 2026   
+Last update: 14 Jan 2026   
 This wiki will document the long term goals of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
 1. _Symbolic-Modified-Nodal-Analysis-using-Python_: a GitHub pages HTML book which documents the Python MNA code.
@@ -20,6 +20,7 @@ Repository 1) is the documentation in book form and 2) is the Python module. At 
 - [ ] write a Python script to extract all the schematic file names and find the .asc files.
 - [ ] Some schematic names might not be exact matches. Reconcile these as part of the effort. Maybe generated a contact sheet. 
 - [ ] Write a Python script to make a list of the book's dependencies, (see shutil) and do backups
+  - see: /home/jeff32/Documents/Quarto_projects/Symbolic-Modified-Nodal-Analysis-using-Python/misc_files/Extract_links_from_json_file.py
 - [ ] Update links to GitHub source code.
 # HTML Book
 GitHub pages HTML book.
@@ -31,17 +32,17 @@ A table to keep track of chapter edits and updates.
 | index.qmd | 1  |  |
 | Preface.qmd | 1 |  |
 | Introduction.qmd | 1 |  |
-| Basic_concepts.qmd | 0 |  |
+| Basic_concepts.qmd | 0 | |
 | Modified_Nodal_Analysis.qmd | 1 |  |
 | MNA_with_python.ipynb | 2 |  |
-| Resistive_networks.ipynb | 0 | Need to clean up notes and comments, remove large blocks of commented text |
+| Resistive_networks.ipynb | 0 |  |
 | RLC_networks.ipynb | 0 |  |
 | Transfer_function.ipynb | 0 |  |
 | Transient_analysis.ipynb | 0 |  |
 | Mutual_inductance.ipynb | 0 |  |
 | Initial_conditions.ipynb | 0 | Still investigating the use of a step function for the inductor's initial conditions since the results don't look correct. |
 | Example-problems.qmd | 1 |  |
-| Two port parameters.ipynb | 1 |  |
+| Two port parameters.ipynb | 1 | replace matrices with markdown equations |
 | Thevenin equivalent circuit.ipynb | 1 |  |
 | State-variable-filter.ipynb | 1 |  |
 | Superposition.ipynb | 1 |  |
@@ -54,7 +55,7 @@ A table to keep track of chapter edits and updates.
 | Modeling Op Amps.ipynb | 1 |  |
 | Op Amp circuits.ipynb | 1 |  |
 | Two amplifier RIAA Phono Preamp.ipynb | 2 |  |
-| mech-sys.ipynb | 2 |  |
+| mech-sys.ipynb | 2 | expand narrative where R's and L's are defined. |
 | Klon Centaur part 1.ipynb | 2 |  |
 | Klon Centaur part 2v0.ipynb | 2 |  |
 | Klon Centaur part 3v1.ipynb | 2 |  |
@@ -79,15 +80,17 @@ A table to keep track of chapter edits and updates.
 | test_15.ipynb | 1 |  |
 | References.qmd | x |  |
 | SymMNA_py.qmd | 2 |  |
-| Change-log.qmd | 1 |  |
+| Change-log.qmd | 1 | include some intro remarks |
 | Google Colab.qmd | 2 |  |
 | SMNA_mobile.ipynb | 2 |  |
 | EasyEDA_schematic_editor.qmd | 2 |  |
 | History_of_Electric_Circuit_Analysis.qmd | 0 |  |
-| Quick_ref.qmd | 0 |  |
+| Quick_ref.qmd | 0 | update variable names |
 
 **Status**:  a number starting at 0 and increasing to indicate state of maturity. A status of zero would indicate an initial draft, whereas a numbers higher than 1 would indicate one or multiple edit and proofreading passes have taken place.
- 
+
+<!-- 
+
 Initial_conditions Notes   
 
 - @Hayt1978 see pages 720 and 721
@@ -96,6 +99,15 @@ Initial_conditions Notes
 - /home/jeff32/Documents/Solving Electrical Engineering Problems with Python Blog/MNA Problem Circuits/Initial conditions
 - /home/jeff32/Documents/JupyterLab/Node Analysis/MNA_problem_circuits/Boost Converter.ipynb
 
+Need notes for next dated update. Schedule to coincide to transition to Lap Top for travel.
+
+| 1/17/2026 | Updates to many chapters. Fixing spelling, grammar and dialog.  |
+
+
+
+
+
+-->
 
 ## Work Flow
 The source material is located in:
