@@ -1,27 +1,28 @@
-# Introduction
-Last update: 14 Jan 2026   
-This wiki will document the long term goals of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
+# Project Introduction
+Last update: 13 Feb 2026   
+This wiki contains the current status of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
 1. _Symbolic-Modified-Nodal-Analysis-using-Python_: a GitHub pages HTML book which documents the Python MNA code.
 1. _SymMNA_: a repository for the Python module that holds the MNA function.
 
-Repository 1) is the documentation in book form and 2) is the Python module. At some point, repository 1) will be up dated and the old code will be purged. 
+Repository 1) is the documentation in book form and 2) is the Python module supporting the HTML book. At some point, repository 1) will be up dated and the old code will be purged. 
 
 ## ToDo List
 
 - [ ] remove old unused files from build folder
-- [ ] Update and add boost converter chapter
+- [ ] Update/fix/add boost converter chapter
 - [ ] update quarto.yml and organize new chapters, remove old chapters, remove commented chapters
-- [ ] update the list of variables
-- [ ] finish the design of the cover
+- [ ] update the list of variables, go through the chapters and make use of variables consistent
+- [x] finish the design of the cover
 - [ ] update change log
 - [x] find old master ToDo list or make new one found here - /home/jeff32/Documents/Quarto_projects/Symbolic-Modified-Nodal-Analysis-using-Python/draft_docs/To Do List.odt
 - [ ] add chapter summary to chapters, draft a template below
-- [ ] write a Python script to extract all the schematic file names and find the .asc files.
-- [ ] Some schematic names might not be exact matches. Reconcile these as part of the effort. Maybe generated a contact sheet. 
+- [ ] write a Python script to extract all the schematic file names and find the .png schematic files. Archive these files.
+- [ ] Some schematic names might not be exact matches. Reconcile these as part of the effort. Maybe generated a contact sheet. Update captions if needed.
 - [ ] Write a Python script to make a list of the book's dependencies, (see shutil) and do backups
   - see: /home/jeff32/Documents/Quarto_projects/Symbolic-Modified-Nodal-Analysis-using-Python/misc_files/Extract_links_from_json_file.py
 - [ ] Update links to GitHub source code.
+- [ ] Reorg backup folder in the Symbolic-modified-nodal-analysis repo
 # HTML Book
 GitHub pages HTML book.
 ## Chapter Status
@@ -87,38 +88,22 @@ A table to keep track of chapter edits and updates.
 | History_of_Electric_Circuit_Analysis.qmd | 0 |  |
 | Quick_ref.qmd | 0 | update variable names |
 
-**Status**:  a number starting at 0 and increasing to indicate state of maturity. A status of zero would indicate an initial draft, whereas a numbers higher than 1 would indicate one or multiple edit and proofreading passes have taken place.
-
-<!-- 
-
-Initial_conditions Notes   
-
-- @Hayt1978 see pages 720 and 721
-- @Johnson1978 see pages 
-- /home/jeff32/Documents/Solving Electrical Engineering Problems with Python Blog/MNA Problem Circuits/Boost Converter
-- /home/jeff32/Documents/Solving Electrical Engineering Problems with Python Blog/MNA Problem Circuits/Initial conditions
-- /home/jeff32/Documents/JupyterLab/Node Analysis/MNA_problem_circuits/Boost Converter.ipynb
-
-Need notes for next dated update. Schedule to coincide to transition to Lap Top for travel.
-
-| 1/17/2026 | Updates to many chapters. Fixing spelling, grammar and dialog.  |
-
-
-
-
-
--->
+**Status** key:  A status of zero indicates an initial draft. A status of 1 or higher indicate that one or multiple edit and proofreading passes have taken place.
 
 ## Work Flow
 The source material is located in:
 - JupyterLab notebooks
-- odt files
+- odt files, which are then copied to qmd files.
 - qmd files
 
 Editing of the source material will touch many of the files as the project matures. Now that the HTML book can be updated with a git commit and push, updates can be incremental. Small incremental updates will have a generic commit comment. Major updates will get an entry in the Revision History Table and the publish date on the home readme.md page and _quarto.yml will reflect the date of the major update.  
 
 I probably should render the book at least once a month during the development of the book. This could coincide with additions to the change log table in the appendix. This will keep ToC, chapter index and references up to date. 
 
+Run the Python scripts to extract and test embedded URLs. Update Change log Table B.3.
+
+When pushing major changes (those with a new entry to the change log), change the publish date on _quarto.yml file.
+ 
 ### Commit Comments
 - Incremental commit: (filename[s])-fix spelling, grammar, code and/or narrative.
 - Commits coinciding with Change_log.qmd updates: major-see Change log in Appendix.    
