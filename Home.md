@@ -2,8 +2,8 @@
 Last update: 13 Feb 2026   
 This wiki contains the current status of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
-1. _Symbolic-Modified-Nodal-Analysis-using-Python_: a GitHub pages HTML book which documents the Python MNA code.
-1. _SymMNA_: a repository for the Python module that holds the MNA function.
+1. [Symbolic-Modified-Nodal-Analysis-using-Python](https://github.com/Tiburonboy/Symbolic-Modified-Nodal-Analysis-using-Python): a GitHub pages HTML book which documents the Python MNA code.
+1. [SymMNA](https://github.com/Tiburonboy/SymMNA): a repository for the Python module that holds the MNA function.
 
 Repository 1) is the documentation in book form and 2) is the Python module supporting the HTML book. At some point, repository 1) will be up dated and the old code will be purged. 
 
