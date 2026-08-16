@@ -1,5 +1,5 @@
 # Project Introduction
-Last update: 13 Feb 2026   
+Last update: 16 Aug 2026   
 This wiki contains the current status of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
 1. [Symbolic-Modified-Nodal-Analysis-using-Python](https://github.com/Tiburonboy/Symbolic-Modified-Nodal-Analysis-using-Python): a GitHub pages HTML book which documents the Python MNA code.
@@ -41,7 +41,7 @@ A table to keep track of chapter edits and updates.
 | Transfer_function.ipynb | 0 |  |
 | Transient_analysis.ipynb | 0 |  |
 | Mutual_inductance.ipynb | 0 |  |
-| Initial_conditions.ipynb | 0 | Still investigating the use of a step function for the inductor's initial conditions since the results don't look correct. |
+| Initial_conditions.ipynb | 2 | |
 | Example-problems.qmd | 1 |  |
 | Two port parameters.ipynb | 1 | replace matrices with markdown equations |
 | Thevenin equivalent circuit.ipynb | 1 |  |
