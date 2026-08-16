@@ -61,7 +61,6 @@ A table to keep track of chapter edits and updates.
 | Klon Centaur part 2v0.ipynb | 2 |  |
 | Klon Centaur part 3v1.ipynb | 2 |  |
 | Wien bridge oscillator.ipynb | 2 |  |
-| Diode Circuit.ipynb | 2 |  |
 | Bridged-T-coil_v2.ipynb | 2 |  |
 | Validation-tests.qmd | 2 |  |
 | test_1.ipynb | 1 |  |
