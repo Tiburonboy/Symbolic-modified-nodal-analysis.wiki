@@ -1,5 +1,5 @@
 # Project Introduction
-Last update: 16 Aug 2026   
+Last update: 12 Nov 2026   
 This wiki contains the current status of this project, which started with the creation of the GitHub repository **_Symbolic-modified-nodal-analysis_**. There are now two related repositories:
 
 1. [Symbolic-Modified-Nodal-Analysis-using-Python](https://github.com/Tiburonboy/Symbolic-Modified-Nodal-Analysis-using-Python): a GitHub pages HTML book which documents the Python MNA code.
@@ -9,24 +9,24 @@ Repository 1) is the documentation in book form and 2) is the Python module supp
 
 ## ToDo List
 
-- [ ] remove old unused files from build folder
+- [x] remove old unused files from build folder
 - [ ] Update/fix/add boost converter chapter
-- [ ] update quarto.yml and organize new chapters, remove old chapters, remove commented chapters
+- [x] update quarto.yml and organize new chapters, remove old chapters, remove commented chapters
 - [ ] update the list of variables, go through the chapters and make use of variables consistent
 - [x] finish the design of the cover
 - [ ] update change log
 - [x] find old master ToDo list or make new one found here - /home/jeff32/Documents/Quarto_projects/Symbolic-Modified-Nodal-Analysis-using-Python/draft_docs/To Do List.odt
 - [ ] add chapter summary to chapters, draft a template below
-- [ ] write a Python script to extract all the schematic file names and find the .png schematic files. Archive these files.
+- [x] write a Python script to extract all the schematic file names and find the .png schematic files. Archive these files.
 - [ ] Some schematic names might not be exact matches. Reconcile these as part of the effort. Maybe generated a contact sheet. Update captions if needed.
-- [ ] Write a Python script to make a list of the book's dependencies, (see shutil) and do backups
+- [x] Write a Python script to make a list of the book's dependencies, (see shutil) and do backups
   - see: /home/jeff32/Documents/Quarto_projects/Symbolic-Modified-Nodal-Analysis-using-Python/misc_files/Extract_links_from_json_file.py
 - [ ] Update links to GitHub source code.
 - [ ] Reorg backup folder in the Symbolic-modified-nodal-analysis repo
 # HTML Book
 GitHub pages HTML book.
 ## Chapter Status
-A table to keep track of chapter edits and updates.
+A table to keep track of chapter edits and updates. Update version of SymPy is being used. 
 
 | Chapter/file name | Status | Notes |
 |:---|:---:|:---|
@@ -41,14 +41,14 @@ A table to keep track of chapter edits and updates.
 | Transfer_function.ipynb | 0 |  |
 | Transient_analysis.ipynb | 0 |  |
 | Mutual_inductance.ipynb | 0 |  |
-| Initial_conditions.ipynb | 2 | |
+| Initial_conditions.ipynb | 0 | Updates are being made for the inductor's initial condition. |
 | Example-problems.qmd | 1 |  |
-| Two port parameters.ipynb | 1 | replace matrices with markdown equations |
+| Two port parameters.ipynb | 1 | Replace matrices with markdown equations |
 | Thevenin equivalent circuit.ipynb | 1 |  |
 | State-variable-filter.ipynb | 1 |  |
 | Superposition.ipynb | 1 |  |
 | 2nd_order_BRF.ipynb | 1 |  |
-| Elliptic-function-LPF.ipynb | 1 |  |
+| Elliptic-function-LPF.ipynb | 1 | Symbolic analysis added, rewrites are needed. |
 | Bridge-T.ipynb | 1 |  |
 | Pi-Filter.ipynb | 1 |  |
 | SIDO-low-pass-filter.ipynb | 1 |  |
@@ -61,6 +61,7 @@ A table to keep track of chapter edits and updates.
 | Klon Centaur part 2v0.ipynb | 2 |  |
 | Klon Centaur part 3v1.ipynb | 2 |  |
 | Wien bridge oscillator.ipynb | 2 |  |
+| Diode Circuit.ipynb | 0 | Removed from book. A bit off topic and works needs to be done to the last section. |
 | Bridged-T-coil_v2.ipynb | 2 |  |
 | Validation-tests.qmd | 2 |  |
 | test_1.ipynb | 1 |  |
